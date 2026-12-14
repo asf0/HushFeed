@@ -20,6 +20,7 @@ import org.junit.Test
 class DefaultSelectionPolicyTest {
     private val keptOut = mapOf(
         "Accent color" to "rewrites TikTok's accent color resources while patching, with no switch to take it back",
+        "Block gifts and coin purchases" to "refuses spending requests, with no switch",
         "Block P2P video relay" to "takes the relay's files out of the APK while patching",
         "Change app name" to "changes the name Android shows for the app",
         "Custom launcher icon" to "changes the launcher icon",

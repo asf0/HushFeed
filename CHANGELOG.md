@@ -35,6 +35,7 @@ Every Hushfeed release, newest first.
 
 ### Changes
 
+* New `Block gifts and coin purchases` patch, for keeping impulse spending off. It stops TikTok sending LIVE, video and comment gifts, treasure boxes and gifted subscriptions, and stops Google Play's payment sheet from opening, so nothing can be bought through it. A short notice says why. LIVE's rose and gift buttons are left out, and so is the recharge sheet's row for TikTok's website, LIVE's links to tiktok.com/coin don't open, and most of TikTok's own notices in a LIVE chat are left out. It has no switch and Pause Hushfeed doesn't lift it. Patch again without it to take it off.
 * Hushfeed moves to TikTok 48.2.3, and only that one. 48.2.1 isn't supported anymore. Get the 48.2.3 bundle or APK from APKMirror and patch it with your usual signing key so your login and settings come along.
 * `Hide playable games` also hides videos that link to a TikTok Minis game, the ones with a game's icon and name over the caption. Marking them Not interested didn't stop them (#697).
 * A long LIVE recording with the `Screen` source no longer stops at the 2 GB size limit either. It goes on in a new video while the LIVE is still on screen, the way `Stream only` does, and Android doesn't ask to record the screen again in between (#526).

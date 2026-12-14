@@ -15,7 +15,7 @@ final class L10nTranslationsZh_Hans {
     }
 
     static Map<String, String> build() {
-        Map<String, String> table = new HashMap<>(7394);
+        Map<String, String> table = new HashMap<>(7396);
         fill0(table);
         fill1(table);
         fill2(table);
@@ -3003,6 +3003,8 @@ final class L10nTranslationsZh_Hans {
                 "Hushfeed %1$s 已发布");
         table.put("Hushfeed blocked TikTok's reports here. It hasn't confirmed that you stay off viewer lists.",
                 "Hushfeed 在此屏蔽了 TikTok 的报告。它尚未确认你是否不在观看者列表中.");
+        table.put("Hushfeed blocked this to protect your spending",
+                "为保护你的支出，Hushfeed 已拦截此操作");
         table.put("Hushfeed can't read the creator pattern %1$s",
                 "Hushfeed 无法读取创建者模式 %1$s");
         table.put("Hushfeed is active",
@@ -3029,11 +3031,11 @@ final class L10nTranslationsZh_Hans {
                 "Hushfeed 的下载器：%1$s");
         table.put("Hushfeed's menu switches the stream quality, records, copies the host's username, shares the LIVE and sets the recording quality. The share sheet has Record too on Android 14 or later.",
                 "Hushfeed 菜单可以切换直播画质、录制、复制主播的用户名、分享 LIVE 并设置录制画质。在 Android 14 或更高版本上，分享面板也有记录.");
-        table.put("Hushfeed's switches are paused. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.",
-                "Hushfeed 的开关已暂停。你的设置将保持保存。修补时所做的更改（例如应用程序的名称或图标）将保留.");
     }
 
     private static void fill24(Map<String, String> table) {
+        table.put("Hushfeed's switches are paused. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.",
+                "Hushfeed 的开关已暂停。你的设置将保持保存。修补时所做的更改（例如应用程序的名称或图标）将保留.");
         table.put("Icon changed",
                 "图标已更改");
         table.put("Identify the song with Shazam",
@@ -3152,11 +3154,11 @@ final class L10nTranslationsZh_Hans {
                 "保留活动记录");
         table.put("Keep captions available",
                 "保持字幕可用");
-        table.put("Keep captions in Clear display",
-                "保持字幕清晰显示");
     }
 
     private static void fill25(Map<String, String> table) {
+        table.put("Keep captions in Clear display",
+                "保持字幕清晰显示");
         table.put("Keep clear screen in the next LIVE",
                 "在下一个 LIVE 中保持清屏");
         table.put("Keep faded controls in Clear display",
@@ -3275,11 +3277,11 @@ final class L10nTranslationsZh_Hans {
                 "LIVE 已静音");
         table.put("LIVE name alerts",
                 "LIVE 点名提醒");
-        table.put("LIVE profile card background",
-                "LIVE 个人资料卡背景");
     }
 
     private static void fill26(Map<String, String> table) {
+        table.put("LIVE profile card background",
+                "LIVE 个人资料卡背景");
         table.put("LIVE profile card text",
                 "LIVE 个人资料卡文字");
         table.put("LIVE recording quality",
@@ -3398,11 +3400,11 @@ final class L10nTranslationsZh_Hans {
                 "让主播看到你");
         table.put("Let the last video finish",
                 "让最后一个视频结束吧");
-        table.put("Let the music line use the free width",
-                "让音乐线使用空余宽度");
     }
 
     private static void fill27(Map<String, String> table) {
+        table.put("Let the music line use the free width",
+                "让音乐线使用空余宽度");
         table.put("Let the video reach the bottom of the screen on the main feed and show the tabs over it with no bar behind them.",
                 "让视频到达主信息流的屏幕底部，并在其上方显示选项卡，且后面没有任何栏.");
         table.put("Let the video reach the top of the screen, with the clock and status icons over it. Works on the main feed and on videos you open from search, a profile or your Liked and Favorites. The tabs at the top stay where they are.",
@@ -3521,11 +3523,11 @@ final class L10nTranslationsZh_Hans {
                 "在别人的主页上做本机修改");
         table.put("Local profile counts",
                 "本地档案计数");
-        table.put("Local verified badge",
-                "本地验证徽章");
     }
 
     private static void fill28(Map<String, String> table) {
+        table.put("Local verified badge",
+                "本地验证徽章");
         table.put("Locale and time zone: %1$s",
                 "区域设置和时区：%1$s");
         table.put("Location-tagged videos",
@@ -3644,11 +3646,11 @@ final class L10nTranslationsZh_Hans {
                 "也匹配文字贴纸");
         table.put("Matches the rule: %1$s",
                 "匹配规则：%1$s");
-        table.put("Material You",
-                "Material You");
     }
 
     private static void fill29(Map<String, String> table) {
+        table.put("Material You",
+                "Material You");
         table.put("Maximum",
                 "最大");
         table.put("Maximum post age",
@@ -3767,11 +3769,11 @@ final class L10nTranslationsZh_Hans {
                 "网络错误。已移除 %1$d 项.");
         table.put("Network error. %1$d unfollowed.",
                 "网络错误。已取消关注 %1$d 个.");
-        table.put("Network proxy",
-                "网络代理");
     }
 
     private static void fill30(Map<String, String> table) {
+        table.put("Network proxy",
+                "网络代理");
         table.put("Never from these countries",
                 "从来没有来自这些国家");
         table.put("New comment emoji",
@@ -3890,11 +3892,11 @@ final class L10nTranslationsZh_Hans {
                 "未找到匹配的诊断");
         table.put("No matching settings",
                 "没有匹配的设置");
-        table.put("No more tries that day.",
-                "当天不再尝试.");
     }
 
     private static void fill31(Map<String, String> table) {
+        table.put("No more tries that day.",
+                "当天不再尝试.");
         table.put("No original photos, so TikTok saves it instead",
                 "没有原始照片，改由 TikTok 保存");
         table.put("No other app takes shared text",
@@ -4013,11 +4015,11 @@ final class L10nTranslationsZh_Hans {
                 "目前没有正在保存的内容");
         table.put("Nothing new was imported",
                 "没有导入任何新内容");
-        table.put("Nothing on this page changes what TikTok does until they are on.",
-                "在它们打开之前，此页面上的任何内容都不会改变 TikTok 的功能.");
     }
 
     private static void fill32(Map<String, String> table) {
+        table.put("Nothing on this page changes what TikTok does until they are on.",
+                "在它们打开之前，此页面上的任何内容都不会改变 TikTok 的功能.");
         table.put("Nothing recorded. Start, then leave settings.",
                 "未记录任何内容，请开始后退出设置.");
         table.put("Nothing to remove",
@@ -4136,11 +4138,11 @@ final class L10nTranslationsZh_Hans {
                 "只有带水印的副本，已保存到 %1$s");
         table.put("Only bottom tabs TikTok has loaded on this device are shown here. This doesn't force unavailable tabs to appear.",
                 "此处仅显示已加载到该设备上的底部选项卡 TikTok。这不会强制显示不可用的选项卡.");
-        table.put("Only fields the Lab can check and copy safely are shown.",
-                "仅显示实验室可以安全检查和复制的字段.");
     }
 
     private static void fill33(Map<String, String> table) {
+        table.put("Only fields the Lab can check and copy safely are shown.",
+                "仅显示实验室可以安全检查和复制的字段.");
         table.put("Only from these countries",
                 "仅来自这些国家");
         table.put("Only on the sides of the video",
@@ -4259,11 +4261,11 @@ final class L10nTranslationsZh_Hans {
                 "原语言");
         table.put("Original message",
                 "原始消息");
-        table.put("Original order",
-                "原始顺序");
     }
 
     private static void fill34(Map<String, String> table) {
+        table.put("Original order",
+                "原始顺序");
         table.put("Original photos",
                 "原始照片");
         table.put("Original sound",
@@ -4382,11 +4384,11 @@ final class L10nTranslationsZh_Hans {
                 "从 Hushfeed 自带的 %1$s 种字体中选择一种。每种字体都以其自身样式显示.");
         table.put("Pick stories to save",
                 "选择要保存的快拍");
-        table.put("Pick the actions to remove from the share sheet. Names you typed by hand that TikTok hasn't shown yet stay in the list above.",
-                "选择要从共享表中删除的操作。你手动输入但 TikTok 尚未显示的姓名仍保留在上面的列表中.");
     }
 
     private static void fill35(Map<String, String> table) {
+        table.put("Pick the actions to remove from the share sheet. Names you typed by hand that TikTok hasn't shown yet stay in the list above.",
+                "选择要从共享表中删除的操作。你手动输入但 TikTok 尚未显示的姓名仍保留在上面的列表中.");
         table.put("Pick the buttons to take off the column. The rest stay where they are.",
                 "选择按钮以取下该列。其余的人留在原地.");
         table.put("Pick the export TikTok sends from Settings and privacy > Account > Download your data, in JSON format. The videos it lists as liked or favorited are saved like picked videos, up to %1$s at a time.",
@@ -4505,11 +4507,11 @@ final class L10nTranslationsZh_Hans {
                 "发布于 %1$s");
         table.put("Posting",
                 "发帖");
-        table.put("Posts",
-                "帖子");
     }
 
     private static void fill36(Map<String, String> table) {
+        table.put("Posts",
+                "帖子");
         table.put("Posts deleted: %1$d of %2$d",
                 "已删除帖子：%1$d / %2$d");
         table.put("Posts in a whole profile save",
@@ -4628,11 +4630,11 @@ final class L10nTranslationsZh_Hans {
                 "证明");
         table.put("Protect external pages in TikTok's browser",
                 "保护 TikTok 浏览器中的外部页面");
-        table.put("Proxy %1$s is down. Turn it off if TikTok won't load.",
-                "代理 %1$s 无法连接。TikTok 无法加载时请关闭代理.");
     }
 
     private static void fill37(Map<String, String> table) {
+        table.put("Proxy %1$s is down. Turn it off if TikTok won't load.",
+                "代理 %1$s 无法连接。TikTok 无法加载时请关闭代理.");
         table.put("Proxy %1$s needs a user name and password",
                 "代理 %1$s 需要用户名和密码");
         table.put("Proxy %1$s refused your user name or password",
@@ -4751,11 +4753,11 @@ final class L10nTranslationsZh_Hans {
                 "从现在开始记录这个LIVE");
         table.put("Recorded gate reads (%1$d)",
                 "记录的门读数 (%1$d)");
-        table.put("Recording files deleted",
-                "录制文件已删除");
     }
 
     private static void fill38(Map<String, String> table) {
+        table.put("Recording files deleted",
+                "录制文件已删除");
         table.put("Recording files need recovery",
                 "录制文件需要恢复");
         table.put("Recording goes on in a new video",
@@ -4874,11 +4876,11 @@ final class L10nTranslationsZh_Hans {
                 "%1$d 秒后取消点赞");
         table.put("Removing reposts in %1$d",
                 "%1$d 秒后移除转发");
-        table.put("Removing the kept messages",
-                "正在删除保留的消息");
     }
 
     private static void fill39(Map<String, String> table) {
+        table.put("Removing the kept messages",
+                "正在删除保留的消息");
         table.put("Removing the picked comments in %1$d",
                 "%1$d 秒后删除所选评论");
         table.put("Reopen Hushfeed settings, then choose the file",
@@ -4997,11 +4999,11 @@ final class L10nTranslationsZh_Hans {
                 "直播间 ID %1$s");
         table.put("Room ID copied",
                 "已复制直播间 ID");
-        table.put("Round the corners on profile grids",
-                "个人资料网格显示圆角");
     }
 
     private static void fill40(Map<String, String> table) {
+        table.put("Round the corners on profile grids",
+                "个人资料网格显示圆角");
         table.put("Rounder",
                 "更圆");
         table.put("Rows",
@@ -5120,11 +5122,11 @@ final class L10nTranslationsZh_Hans {
                 "也保存声音");
         table.put("Save the video's cover",
                 "保存视频的封面");
-        table.put("Save the video's cover picture at the largest size TikTok has, each time you tap Download. It goes to your photo folder, named after the video.",
-                "每次点击“下载”时，以 TikTok 具有的最大尺寸保存视频的封面图片。它会转到你的照片文件夹，以视频命名.");
     }
 
     private static void fill41(Map<String, String> table) {
+        table.put("Save the video's cover picture at the largest size TikTok has, each time you tap Download. It goes to your photo folder, named after the video.",
+                "每次点击“下载”时，以 TikTok 具有的最大尺寸保存视频的封面图片。它会转到你的照片文件夹，以视频命名.");
         table.put("Save the videos @%1$s has seen, and when, to a JSON file. Anyone who opens the file can see that viewing history.",
                 "将 @%1$s 看过的视频以及时间保存到 JSON 文件中。任何打开该文件的人都可以看到该查看历史记录.");
         table.put("Save this account's seen videos, and when they were watched, to a JSON file. Anyone who opens the file can see that viewing history.",
@@ -5243,11 +5245,11 @@ final class L10nTranslationsZh_Hans {
                 "将 Hushfeed 设置和功能门实验室规则保存到文件中.");
         table.put("Saving",
                 "节省");
-        table.put("Saving %1$s of %2$s",
-                "节省 %2$s 的 %1$s");
     }
 
     private static void fill42(Map<String, String> table) {
+        table.put("Saving %1$s of %2$s",
+                "节省 %2$s 的 %1$s");
         table.put("Saving %1$s of %2$s: %3$s",
                 "保存 %2$s 的 %1$s： %3$s");
         table.put("Saving %1$s original photos",
@@ -5366,11 +5368,11 @@ final class L10nTranslationsZh_Hans {
                 "声音试听进度条");
         table.put("Seek bar on video stories",
                 "在视频故事中搜索栏");
-        table.put("Seek by",
-                "寻找依据");
     }
 
     private static void fill43(Map<String, String> table) {
+        table.put("Seek by",
+                "寻找依据");
         table.put("Seek from the edges",
                 "从边缘拖动");
         table.put("Seen",
@@ -5489,11 +5491,11 @@ final class L10nTranslationsZh_Hans {
                 "分享");
         table.put("Share a comment or send it in a chat even when TikTok says it can't be shared.",
                 "即使 TikTok 说某条评论不能分享，也可以分享它或在聊天中发送.");
-        table.put("Share any comment",
-                "分享任意评论");
     }
 
     private static void fill44(Map<String, String> table) {
+        table.put("Share any comment",
+                "分享任意评论");
         table.put("Share in a LIVE's small window",
                 "在 LIVE 小窗口中分享");
         table.put("Share profile",
@@ -5612,11 +5614,11 @@ final class L10nTranslationsZh_Hans {
                 "显示上次报告");
         table.put("Show likes",
                 "显示点赞");
-        table.put("Show likes on stories",
-                "在故事中显示点赞数");
     }
 
     private static void fill45(Map<String, String> table) {
+        table.put("Show likes on stories",
+                "在故事中显示点赞数");
         table.put("Show likes, comments, shares and saves as a percentage of views, next to the creator's name and after the view count on profile grids.",
                 "在创建者姓名旁边以及个人资料网格上的观看次数之后，以观看次数的百分比形式显示点赞、评论、分享和保存.");
         table.put("Show message times",
@@ -5735,11 +5737,11 @@ final class L10nTranslationsZh_Hans {
                 "显示何时使用摄像头或麦克风");
         table.put("Show where a video was posted",
                 "显示视频的发布位置");
-        table.put("Show where commenters are from",
-                "显示评论者来自哪里");
     }
 
     private static void fill46(Map<String, String> table) {
+        table.put("Show where commenters are from",
+                "显示评论者来自哪里");
         table.put("Show your newest comments at the top of the Activity page and likes below, each scrolling on its own. The bar between them swaps the two lists or hides the lower one until you bring it back. Picking another list from Activity still shows just that list. Applies the next time the page opens.",
                 "在活动页面顶部显示你最新的评论，下方显示点赞，两部分各自滚动。中间的栏可以交换两个列表，或隐藏下方的列表直到你重新显示。在“活动”中选择其他列表时仍只显示该列表。下次打开该页面时生效.");
         table.put("Showing %1$s again",
@@ -5858,11 +5860,11 @@ final class L10nTranslationsZh_Hans {
                 "有些回复未能加载，因此不在文件中.");
         table.put("Something is missing from %1$s. Tap for the whole report.",
                 "%1$s 缺少某些内容。点击查看整个报告.");
-        table.put("Song copied",
-                "已复制歌曲");
     }
 
     private static void fill47(Map<String, String> table) {
+        table.put("Song copied",
+                "已复制歌曲");
         table.put("Sort loaded videos in collections",
                 "对收藏夹中已加载的视频排序");
         table.put("Sort loaded videos on Favorites grids",
@@ -5981,11 +5983,11 @@ final class L10nTranslationsZh_Hans {
                 "仍在等待文件应用程序。点击即可停止等待.");
         table.put("Stop",
                 "停止");
-        table.put("Stop LIVE previews opening by themselves",
-                "停止LIVE预览自行打开");
     }
 
     private static void fill48(Map<String, String> table) {
+        table.put("Stop LIVE previews opening by themselves",
+                "停止LIVE预览自行打开");
         table.put("Stop TikTok loading upcoming videos ahead of time and setting up notifications. You won't get notifications, messages included, while this is on. Videos may take a moment longer to start.",
                 "停止 TikTok 提前加载即将播放的视频并设置通知。开启此功能后，你将不会收到通知（包括消息）。视频可能需要更长的时间才能开始.");
         table.put("Stop TikTok loading upcoming videos ahead of time. It uses less data, but videos may take a moment longer to start.",
@@ -6104,11 +6106,11 @@ final class L10nTranslationsZh_Hans {
                 "TikTok 认为自己来自哪个商店");
         table.put("Stores the caption, creator, post date and link inside the video file, where media players can read them. Applies to saves made by Hushfeed.",
                 "将标题、创建者、发布日期和链接存储在视频文件中，供媒体播放器读取。适用于 Hushfeed 进行的保存.");
-        table.put("Stories",
-                "故事");
     }
 
     private static void fill49(Map<String, String> table) {
+        table.put("Stories",
+                "故事");
         table.put("Stories and LIVEs",
                 "故事和直播 (LIVE)");
         table.put("Stories from accounts you don't follow leave the stories tray. Stories from accounts you follow stay.",
@@ -6227,11 +6229,11 @@ final class L10nTranslationsZh_Hans {
                 "在 %1$d 秒内点击评论的心两次。双击评论还需要第二次。立即删除点赞.");
         table.put("Tap a story's heart twice within %1$d seconds. Removing a like stays immediate.",
                 "在 %1$d 秒内点击故事的核心两次。立即删除点赞.");
-        table.put("Tap a video to remove it",
-                "点按视频即可移除");
     }
 
     private static void fill50(Map<String, String> table) {
+        table.put("Tap a video to remove it",
+                "点按视频即可移除");
         table.put("Tap again to follow",
                 "再次点击即可关注");
         table.put("Tap again to like",
@@ -6350,11 +6352,11 @@ final class L10nTranslationsZh_Hans {
                 "这个预设来自更新版本的 Hushfeed。请更新 Hushfeed 后再导入.");
         table.put("That preset isn't recognized. Choose another.",
                 "该预设无法识别。选择另一个.");
-        table.put("That seen-history file is damaged or was edited. Nothing was restored.",
-                "该查看历史文件已损坏或已被编辑。什么都没有恢复.");
     }
 
     private static void fill51(Map<String, String> table) {
+        table.put("That seen-history file is damaged or was edited. Nothing was restored.",
+                "该查看历史文件已损坏或已被编辑。什么都没有恢复.");
         table.put("That settings backup contains a feed rule list larger than Hushfeed accepts. Nothing was altered.",
                 "该设置备份包含的信息流规则列表大于 Hushfeed 接受的大小。一切都没有改变.");
         table.put("That settings backup holds a value Hushfeed can't read. Nothing was altered.",
@@ -6473,11 +6475,11 @@ final class L10nTranslationsZh_Hans {
                 "当你返回应用程序时，信息流会等待一次点击，然后才会再次开始播放。消息、个人资料和搜索仍然只需轻轻一按即可完成.");
         table.put("The file app still has the last file. Try again once it lets go, or restart TikTok.",
                 "文件应用程序仍然保留着最后一个文件。松开后重试，或重新启动 TikTok.");
-        table.put("The file couldn't be saved. Try again.",
-                "无法保存文件。请重试.");
     }
 
     private static void fill52(Map<String, String> table) {
+        table.put("The file couldn't be saved. Try again.",
+                "无法保存文件。请重试.");
         table.put("The file hushfeed-safe-mode couldn't be removed. Delete it from TikTok's folder under Android/data to turn Hushfeed back on.",
                 "无法删除文件 hushfeed-safe-mode。将其从 Android/data 下的 TikTok 文件夹中删除，以重新打开 Hushfeed.");
         table.put("The frame couldn't be read. Try again.",
@@ -6596,11 +6598,11 @@ final class L10nTranslationsZh_Hans {
                 "无法查找这首歌。请重试.");
         table.put("The sound couldn't be saved. Try again.",
                 "声音无法保存。再试一次.");
-        table.put("The sticker couldn't be saved. Try again.",
-                "无法保存贴纸。再试一次.");
     }
 
     private static void fill53(Map<String, String> table) {
+        table.put("The sticker couldn't be saved. Try again.",
+                "无法保存贴纸。再试一次.");
         table.put("The sticker sets TikTok adds to the sticker panel in comments and chats, the ones you can't remove, stop showing. Sets you made or added stay.",
                 "TikTok 在评论和聊天的贴纸面板中添加的、你无法移除的贴纸集不再显示。你创建或添加的贴纸集会保留.");
         table.put("The sticker suggestion banner stops showing in a chat. Your own stickers are still in the sticker picker.",
@@ -6719,11 +6721,11 @@ final class L10nTranslationsZh_Hans {
                 "该视频没有自己的声音");
         table.put("This video has no sound to identify",
                 "这个视频没有可识别的声音");
-        table.put("This video has no sound to save",
-                "该视频没有可保存的声音");
     }
 
     private static void fill54(Map<String, String> table) {
+        table.put("This video has no sound to save",
+                "该视频没有可保存的声音");
         table.put("This video is already saved",
                 "该视频已保存");
         table.put("This video's sound has no title to look for",
@@ -6842,11 +6844,11 @@ final class L10nTranslationsZh_Hans {
                 "TikTok 在设定的时间（有时仅两天）后删除保存用于离线观看的视频，无论观看与否。启用此功能后，它们会一直保留，直到你在 TikTok 的离线视频设置中删除它们为止。当你的手机空间不足时，TikTok 仍然可以清除观看的内容.");
         table.put("TikTok reports additional filtered accounts. This list is incomplete.",
                 "TikTok 报告其他已过滤的账号。此列表不完整.");
-        table.put("TikTok reports no more items in this list.",
-                "TikTok 报告此列表中不再有任何项目.");
     }
 
     private static void fill55(Map<String, String> table) {
+        table.put("TikTok reports no more items in this list.",
+                "TikTok 报告此列表中不再有任何项目.");
         table.put("TikTok sees an empty contact list instead of yours. Find Friends and People you may know can no longer use your contacts.",
                 "TikTok 看到的是一个空的联系人列表，而不是你的。查找你可能认识的朋友和人无法再使用你的联系人.");
         table.put("TikTok sees an empty list of apps instead of the apps on your phone. Checks for one specific app, such as when TikTok opens an app you tap, still work.",
@@ -6965,11 +6967,11 @@ final class L10nTranslationsZh_Hans {
                 "今天：%1$d 视频");
         table.put("Too late to put the saved videos back",
                 "为时已晚，无法恢复已保存的视频");
-        table.put("Too many saves running. Try again soon.",
-                "同时保存过多，请稍后再试.");
     }
 
     private static void fill56(Map<String, String> table) {
+        table.put("Too many saves running. Try again soon.",
+                "同时保存过多，请稍后再试.");
         table.put("Top",
                 "顶部");
         table.put("Top (the first tab)",
@@ -7088,11 +7090,11 @@ final class L10nTranslationsZh_Hans {
                 "在此输入一种语言代码，例如 en.");
         table.put("Type some sample text to see whether these rules match it.",
                 "输入一些示例文本以查看这些规则是否匹配.");
-        table.put("Type the other app's ID, like com.dv.adm. The save button sends the video's link there instead of saving. Leave empty to save here.",
-                "输入其他应用程序的 ID，例如 com.dv.adm。保存按钮将视频的链接发送到那里而不是保存。留空以保存此处.");
     }
 
     private static void fill57(Map<String, String> table) {
+        table.put("Type the other app's ID, like com.dv.adm. The save button sends the video's link there instead of saving. Leave empty to save here.",
+                "输入其他应用程序的 ID，例如 com.dv.adm。保存按钮将视频的链接发送到那里而不是保存。留空以保存此处.");
         table.put("Türkçe",
                 "Türkçe");
         table.put("UI size",
@@ -7211,11 +7213,11 @@ final class L10nTranslationsZh_Hans {
                 "使用导入的字体");
         table.put("Use non-personalized search",
                 "使用非个性化搜索");
-        table.put("Use screen lock",
-                "使用屏幕锁定");
     }
 
     private static void fill58(Map<String, String> table) {
+        table.put("Use screen lock",
+                "使用屏幕锁定");
         table.put("Use system emoji",
                 "使用系统表情符号");
         table.put("Use system font",
@@ -7334,11 +7336,11 @@ final class L10nTranslationsZh_Hans {
                 "带有 %1$s 标签的视频");
         table.put("Videos with the sound %1$s",
                 "使用音频 %1$s 的视频");
-        table.put("Videos you like on this phone show up here",
-                "你在这部手机上点赞的视频会显示在这里");
     }
 
     private static void fill59(Map<String, String> table) {
+        table.put("Videos you like on this phone show up here",
+                "你在这部手机上点赞的视频会显示在这里");
         table.put("Videos you save in TikTok Lite come without the watermark. A change applies to videos Lite loads after it.",
                 "你在 TikTok Lite 中保存的视频不带水印。更改只对 Lite 之后加载的视频生效.");
         table.put("Videos you watch show up here",
@@ -7457,11 +7459,11 @@ final class L10nTranslationsZh_Hans {
                 "在主信息流上控件隐形时，创作者名称、标题和音乐行仍然可见.");
         table.put("While you hold a video, slide left or right to step through the speed menu's speeds, and a bubble shows the one you're on. Your next hold starts there. Letting go goes back to normal. A pull-down lock keeps the speed you slid to. On a locked video, letting go locks the new speed.",
                 "按住视频时向左或向右滑动，可在速度菜单的各个速度之间切换，气泡会显示当前速度。下次按住时从这个速度开始。松手后恢复正常。下拉锁定会保留你滑到的速度。在已锁定的视频上，松手会锁定新的速度.");
-        table.put("White",
-                "白色");
     }
 
     private static void fill60(Map<String, String> table) {
+        table.put("White",
+                "白色");
         table.put("White on black",
                 "黑底白字");
         table.put("Who followed you or stopped since the history started, with dates, and who followed you back. It can be saved as a CSV from here.",
@@ -7580,11 +7582,11 @@ final class L10nTranslationsZh_Hans {
                 "你的过滤器隐藏了刚刚发送的所有内容 TikTok。大多数是%1$s.");
         table.put("Your filters hid everything TikTok sent, %1$d times in a row. Most were %2$s.",
                 "你的过滤器连续 %1$d 次隐藏了 TikTok 发送的所有内容。大多数是%2$s.");
-        table.put("Your handle and TikTok name are on the list already. Add other names people call you, separated by commas.",
-                "你的用户名和 TikTok 名字已经在列表里。添加别人称呼你的其他名字，用逗号分隔.");
     }
 
     private static void fill61(Map<String, String> table) {
+        table.put("Your handle and TikTok name are on the list already. Add other names people call you, separated by commas.",
+                "你的用户名和 TikTok 名字已经在列表里。添加别人称呼你的其他名字，用逗号分隔.");
         table.put("Your icon",
                 "你的图标");
         table.put("Your name came up in a LIVE",

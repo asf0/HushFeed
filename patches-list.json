@@ -1834,6 +1834,44 @@
       ]
     },
     {
+      "name": "Block gifts and coin purchases",
+      "description": "Stops TikTok opening Google Play's payment sheet and stops gifts and other coin spending. Hides LIVE's rose and gift buttons, gift goals, other people's gift pop-ups, the match's x2/x3 bonus bar and Enigma offer, and TikTok's gift chat notices, and blocks LIVE's links to tiktok.com/coin. It has no switch, so only patching again without it turns it off.",
+      "category": "Privacy",
+      "use": false,
+      "dependencies": [
+        "Patch"
+      ],
+      "compatiblePackages": {
+        "com.zhiliaoapp.musically": [
+          "48.2.3"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "TikTok",
+          "packageName": "com.zhiliaoapp.musically",
+          "description": null,
+          "appIconColor": 16657493,
+          "signatures": [
+            "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba"
+          ],
+          "targets": [
+            {
+              "version": "48.2.3",
+              "experimental": false,
+              "versionCodes": {
+                "ARM64_V8A": 2024802030,
+                "ARMEABI_V7A": 2024802030,
+                "X86": 2024802030,
+                "X86_64": 2024802030
+              }
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Block installed app scanning",
       "description": "Gives TikTok an empty list when it asks which apps are on your phone, so it learns less about you. Opening another app from TikTok still works. Starts off. Turn it on in Hushfeed settings > Privacy.",
       "category": "Privacy",

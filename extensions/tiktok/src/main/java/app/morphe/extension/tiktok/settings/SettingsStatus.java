@@ -1358,6 +1358,9 @@ public class SettingsStatus {
     public static void enableRiskControlCaptcha() { riskControlCaptchaEnabled = true; }
     public static boolean networkRequestReportEnabled = false;
     public static void enableNetworkRequestReport() { networkRequestReportEnabled = true; }
+
+    public static boolean blockSpendingEnabled = false;
+    public static void enableBlockSpending() { blockSpendingEnabled = true; }
     public static boolean featureGateLabEnabled = false;
     public static void enableFeatureGateLab() { featureGateLabEnabled = true; }
 
